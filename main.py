@@ -1,7 +1,7 @@
 import os
 
 # Municipal Drainage Small Talk, revised after team review.
-ENTRY = 'I accidentally made eye contact with a neighbor who loves talking about municipal drainage.'
+ENTRY = "I accidentally made eye contact with a neighbor who loves talking about municipal drainage."
 
 
 def main():
