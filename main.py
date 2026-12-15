@@ -1,6 +1,6 @@
 import os
 
-# Municipal Drainage Small Talk, first draft after team review.
+# Municipal Drainage Small Talk, revised after team review.
 ENTRY = 'I accidentally made eye contact with a neighbor who loves talking about municipal drainage.'
 
 
